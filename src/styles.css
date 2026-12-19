@@ -25,7 +25,7 @@ input, textarea, select { font: inherit; color: inherit; }
 img.icon { display: block; flex-shrink: 0; }
 
 /* layout */
-.app { display: flex; min-height: 100vh; }
+.app { display: flex; min-height: 100vh; min-width: 1280px; }
 .sidebar {
   width: 216px; flex-shrink: 0; background: var(--surface);
   border-right: 1px solid var(--border);
