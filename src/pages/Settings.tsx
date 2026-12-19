@@ -91,7 +91,7 @@ export default function Settings() {
           </Field>
           <Field label="동아리방 위치"><input className="input" value={club.room} onChange={(e) => set('room', e.target.value)} /></Field>
         </div>
-        <Field label={<>한 줄 소개 <AddedTag /> <span className="muted" style={{ marginLeft: 'auto', fontWeight: 400 }}>{club.tagline.length} / 40</span></>} err={errs.tagline}>
+        <Field label={<>한 줄 소개 <span className="muted" style={{ marginLeft: 'auto', fontWeight: 400 }}>{club.tagline.length} / 40</span></>} err={errs.tagline}>
           <input className={`input${errs.tagline ? ' error' : ''}`} value={club.tagline} onChange={(e) => set('tagline', e.target.value)} />
         </Field>
         <div className="row">
@@ -115,7 +115,7 @@ export default function Settings() {
           </div>
         </div>
         <div className="row">
-          <Field label={<>운영 단위 종류 <AddedTag /></>}>
+          <Field label={<>운영 단위 종류</>}>
             <select className="input" value={club.unitKind} onChange={(e) => set('unitKind', e.target.value)}><option>기수</option><option>학기</option><option>연도</option></select>
           </Field>
           <Field label={<>
@@ -124,7 +124,6 @@ export default function Settings() {
               style={{ width: 32, height: 18, borderRadius: 9, border: 0, padding: 0, position: 'relative', cursor: 'pointer', transition: 'background .15s', background: club.partOn ? 'var(--primary)' : '#c9ced6' }}>
               <span style={{ position: 'absolute', top: 2, left: club.partOn ? 16 : 2, width: 14, height: 14, borderRadius: 7, background: '#fff', transition: 'left .15s' }} />
             </button>
-            <AddedTag />
           </>} err={touched ? errs.parts : ''}>
             <input className={`input${touched && errs.parts ? ' error' : ''}`} value={club.parts} disabled={!club.partOn} placeholder="쉼표로 구분 (예: Dev, Design)" onChange={(e) => set('parts', e.target.value)} />
           </Field>
