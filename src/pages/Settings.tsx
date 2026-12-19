@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AddedTag, Badge, Modal, Sk, useLoading, useNav } from '../ui'
+import { Badge, Modal, Sk, useLoading, useNav } from '../ui'
 import { useStore } from '../store'
 import { Field } from './Roster'
 import { today, type Club, type Member } from '../data'
@@ -164,7 +164,7 @@ export default function Settings() {
           <button className="btn md" onClick={() => setModal('staff')}>운영진 지정</button>
           <button className="btn md" disabled={!staff.length} onClick={() => setModal('handover')}>회장 인계</button>
         </div>
-        <div className="title-row" style={{ padding: '12px 20px', gap: 6 }}><span style={{ fontSize: 14, fontWeight: 700 }}>회장과 운영진 명단</span><AddedTag /></div>
+        <div className="title-row" style={{ padding: '12px 20px', gap: 6 }}><span style={{ fontSize: 14, fontWeight: 700 }}>회장과 운영진 명단</span></div>
         <div className="table-head">
           <div className="cell grow">이름</div><div className="cell" style={{ width: 160 }}>학번</div><div className="cell" style={{ width: 120 }}>역할</div>
           <div className="cell" style={{ width: 160 }}>학과</div><div className="cell" style={{ width: 100 }} />
